@@ -8,3 +8,9 @@ The following challenge is aimed at understanding skills in quantitative analysi
 
 Challenge Note: Please be as specific as possible with your answers. Include screenshots or mock-ups if needed; providing examples is strongly suggested.
 
+1. Given set attached data, please write a SQL query where for each of the top 2 destinations by spend and bookings, determine for each day of the week.
+
+2. Write a SQL query that finds the top 5 hotels by room nights.
+
+3. Analyse the dataset and talk about your findings.
+
